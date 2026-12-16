@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zhang33x · 前端工程师</title>
+<style>
+  :root {
+    --bg: #f7f8fc;
+    --card: #fff;
+    --text: #0f172a;
+    --soft: #64748b;
+    --border: #e6e8f0;
+    --accent: #6366f1;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- 头部 ---------- */
+  header {
+    padding: 72px 0 40px;
+    text-align: center;
+  }
+
+  .avatar {
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 22px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: #fff;
+    font-size: 30px;
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+    letter-spacing: -1px;
+  }
+
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+  }
+
+  .role {
+    color: var(--soft);
+    margin-top: 6px;
+    font-size: 15px;
+  }
+
+  .links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+
+  .links a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .links a:hover { text-decoration: underline; }
+
+  /* ---------- 板块 ---------- */
+  section { padding: 36px 0; }
+
+  h2 {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+
+  p { color: var(--soft); }
+
+  /* ---------- 技能 ---------- */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tag {
+    padding: 5px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    background: #eef0fb;
+    color: #4f46e5;
+    font-weight: 500;
+  }
+
+  /* ---------- 项目 ---------- */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 14px;
+    transition: 0.2s;
+  }
+
+  .card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+
+  .card h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+
+  .card p { font-size: 14px; }
+
+  /* ---------- 页脚 ---------- */
+  footer {
+    text-align: center;
+    padding: 40px 0 60px;
+    font-size: 13px;
+    color: var(--soft);
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="avatar">LM</div>
+    <h1>李明</h1>
+    <p class="role">前端工程师 · 上海</p>
+    <div class="links">
+      <a href="mailto:hello@liming.dev">邮箱</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="#" target="_blank" rel="noopener">博客</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>关于</h2>
+    <p>
+      专注前端开发 5 年，喜欢在设计与工程的交叉点做事。
+      做过从 0 到 1 的 SaaS 产品，也做过百万日活的性能优化。
+      不写代码的时候在骑行或煮咖啡。
+    </p>
+  </section>
+
+  <section>
+    <h2>技能</h2>
+    <div class="tags">
+      <span class="tag">HTML / CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">TypeScript</span>
+      <span class="tag">React</span>
+      <span class="tag">Vue 3</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">Vite</span>
+      <span class="tag">Figma</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>项目</h2>
+
+    <div class="card">
+      <h3>Nebula UI</h3>
+      <p>开源的 React 组件库，40+ 组件，GitHub 2.3k stars。</p>
+    </div>
+
+    <div class="card">
+      <h3>Insight Dashboard</h3>
+      <p>实时数据分析平台，5 万+ 日活用户。</p>
+    </div>
+
+    <div class="card">
+      <h3>FastSite</h3>
+      <p>静态站点构建工具，冷启动构建提速 6 倍。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>联系</h2>
+    <p>有合作或交流的想法，欢迎发邮件到 <a href="mailto:hello@liming.dev" style="color:var(--accent)">hello@liming.dev</a>。</p>
+  </section>
+
+  <footer>© 2025 李明</footer>
+
+</div>
+
+</body>
+</html>
